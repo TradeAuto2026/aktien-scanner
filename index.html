@@ -1,0 +1,10 @@
+<!doctype html>
+<html lang="de"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover"><meta name="theme-color" content="#101827"><link rel="manifest" href="manifest.json"><link rel="stylesheet" href="styles.css"><title>Aktien-Scanner</title></head>
+<body><header><div><small>DEIN ANALYSE-DASHBOARD</small><h1>Aktien-Scanner</h1></div><span id="status">Demo-Daten</span></header>
+<main><section class="hero"><small>QUALITÄT × MOMENTUM</small><h2>Chancen erkennen.<br><em>Risiken im Blick behalten.</em></h2><p>Tägliche Vorauswahl von Aktien aus den USA und Europa.</p></section>
+<section class="stats"><article><small>Startkapital</small><b>1.000 €</b><small>Projektannahme</small></article><article><small>Äußerste Verlusttoleranz</small><b>500 €</b><small>50 % – kein Verlustziel</small></article></section>
+<div class="heading"><div><small>MARKTÜBERSICHT</small><h2>Aktien-Rangliste</h2></div><label class="upload">CSV laden<input id="csv" type="file" accept=".csv"></label></div>
+<p class="hint">Die folgenden Werte sind Beispieldaten, keine aktuellen Börsendaten. Später kannst du hier den Export unseres Scanners einlesen.</p><section id="stocks"></section>
+<section class="note"><h3>Unsere Bewertungslogik</h3><p>Fundamentaldaten <b>50 %</b></p><div class="bar"><i></i></div><p>Trading &amp; Momentum <b>50 %</b></p><div class="bar"><i></i></div><small>Der Score ist keine Gewinnwahrscheinlichkeit und keine Kaufempfehlung. Die Regeln müssen historisch getestet werden.</small></section></main>
+<nav><a class="active" href="#">Übersicht</a><a href="#risk">Risiko</a><a href="#method">Methode</a></nav><div id="risk" class="hidden">Risikohinweis</div><div id="method" class="hidden">Methodik</div>
+<script src="app.js"></script><script>if('serviceWorker'in navigator)addEventListener('load',()=>navigator.serviceWorker.register('./sw.js').catch(()=>{}));</script></body></html>
